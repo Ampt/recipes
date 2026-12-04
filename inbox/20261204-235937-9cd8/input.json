@@ -1,0 +1,11 @@
+{
+  "type": "photo",
+  "text": "",
+  "notes": "Scale this to a 4x batch - thats what we've found to be right. Use the ingredients from the picture with two pages, and the full instructions from the picture with one page please.",
+  "images": [
+    "1.jpg",
+    "2.jpg"
+  ],
+  "attempt": 1,
+  "createdAt": "2026-12-04T23:59:37.439Z"
+}
