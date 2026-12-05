@@ -10,7 +10,7 @@ dateAdded: 2026-12-04
 ### Wings
 
 - 12 lb. turkey and/or chicken wings, flats and drumettes separated
-- 8 Tbsp. extra-virgin olive oil, divided
+- 1 cup extra-virgin olive oil, divided
 
 ### Aromatics
 
@@ -22,8 +22,8 @@ dateAdded: 2026-12-04
 
 ### Beurre manié
 
-- 24 Tbsp. (1 1/2 cups) all-purpose flour
-- 16 Tbsp. (2 cups) unsalted butter, room temperature
+- 1 1/2 cups all-purpose flour
+- 1 cup (2 sticks) unsalted butter, room temperature
 
 ### Gravy
 
@@ -36,8 +36,8 @@ dateAdded: 2026-12-04
 
 ## Steps
 
-1. Preheat oven to 450°. Toss wings in a large cast-iron skillet (or several skillets or roasting pans, as needed for the larger batch) with 4 Tbsp. oil until coated. Roast, tossing halfway through, until golden brown and starting to crisp, 25–35 minutes.
-2. Remove wings from oven and add garlic, shallots, ginger, mushrooms, peppercorns, and remaining 4 Tbsp. oil to the pan; toss to coat. Return to oven and roast, tossing halfway through, until wings are deeply browned and crisp and vegetables are browned, 30–40 minutes more.
+1. Preheat oven to 450°. Toss wings in a large cast-iron skillet (or several skillets or roasting pans, as needed for the larger batch) with 1/2 cup oil until coated. Roast, tossing halfway through, until golden brown and starting to crisp, 25–35 minutes.
+2. Remove wings from oven and add garlic, shallots, ginger, mushrooms, peppercorns, and remaining 1/2 cup oil to the pan; toss to coat. Return to oven and roast, tossing halfway through, until wings are deeply browned and crisp and vegetables are browned, 30–40 minutes more.
 3. Meanwhile, mash together flour and butter in a small bowl with your fingers or a fork until homogenous. Set beurre manié aside.
 4. Remove skillet from oven and set on stovetop over medium-high heat. Add sherry and cook, stirring and scraping up any browned bits with a wooden spoon, until sherry is almost completely reduced, about 2 minutes.
 5. Scrape wings and aromatics into a large pot and add parsley and stock. Bring to a low simmer over medium-high heat. Reduce heat and simmer gently, skimming fat from surface occasionally and turning wings so both sides get a chance to be submerged, until liquid is flavorful, mahogany in color, and reduced by about one-third. This will take longer for a larger batch than the original 30–40 minutes.
